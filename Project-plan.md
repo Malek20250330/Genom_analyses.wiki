@@ -1,5 +1,5 @@
 #  Systems biology of industrial oxytetracycline production in Streptomyces rimosus:
-the secrets of a mutagenized hyperproducer
+# the secrets of a mutagenized hyperproducer
 
 ## Project Plan
 
@@ -35,11 +35,13 @@ The aim of this project is to Reproduce the genome of Streptomyces rimosus and R
 * MUMmerplot
 * Prokka
 * BWA
-* featureCounts
+* Htseq
+* Deseq2
 * BLAST
+* ACT
 
 
-
+![Uploading image.png…]()
 
 
 
