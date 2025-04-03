@@ -11,6 +11,12 @@ The purpose of the study in this article is to investigate the molecular changes
 
 The aim of this project is to Reproduce the genome of Streptomyces rimosus and Re-analyze the data from the study on Streptomyces rimosus genome and transcriptome analysis, focusing on comparing the mutant strain HP126 to the wild-type strain R7 in terms of gene expression and the effects on oxytetracylcline production. To investigate how Genomic rearrangements in the mutant strain S.rimosus HP126 affect its gene expressions and What are the differences in gene expression between the mutant strain HP16 and the wild-type strain, and how do these differences relate to the production of oxytetracycline.
 
+## Types of data and space needed for storage
+
+Genomic data: Raw sequencing reads (short and long reads) for assembly, and resulting genome files (FASTA format). Can be several GB in size.
+RNA-seq data: Processed sequence alignment files and differential expression results. Can take up to 10-20 GB.
+
+
 ## Types of Analyses and Software 
 
 ### Types of analyses
@@ -54,11 +60,9 @@ The aim of this project is to Reproduce the genome of Streptomyces rimosus and R
 | Visualization              | DNA, RNA                              | Act        | N/A                              | 23/5        |
 
 
+## Data Management
 
-![Uploading image.png…]()
-
-
-
+Use version control (GitHub) to track changes to scripts or analysis workflows. Keep README file for each folder explaining the contents and the version of the data.
 
 
 
