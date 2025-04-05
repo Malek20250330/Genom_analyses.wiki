@@ -41,8 +41,8 @@ RNA-seq data: Processed sequence alignment files and differential expression res
 * MUMmerplot
 * Prokka
 * BWA
-* Htseq
-* Deseq2
+* HtSeq
+* DESeq2
 * BLAST
 * ACT
 
