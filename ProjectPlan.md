@@ -60,6 +60,23 @@ RNA-seq data: Processed sequence alignment files and differential expression res
 | Visualization              | DNA                              | Act        | N/A                              | 23/5        |
 
 
+## Data Organization
+
+### Folder Structure
+
+* Genome_analyses/fastqc_raw (for quality before processing, DNA and RNA)
+* Genome _analyses/trimmed_data (for processing of DNA and RNA)
+* Genome_analyses/fastqc_trim (for quality control after trimming, DNA and RNA)
+* Genom_analyses/Processed_data/genomic (for assembled genomes and evaluation)
+* Genome_analyses/Processed_data/RNA_seq (for aligned reads, DESeq2 results)
+* Genome_analyses/Annotation (for DNA)
+* Genome_analyses/Result/Differential_expression (for RNA)
+* Genome_analyses/Result/compare (for Blast)
+* Genome_analyses/Result/Figures (for visualization)
+* Genome_analyses/Code/ (several file)
+
+
+
 ## Data Management
 
 Use version control (GitHub) to track changes to scripts or analysis workflows. Keep README file for each folder explaining the contents and the version of the data.
