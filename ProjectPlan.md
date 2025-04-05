@@ -55,9 +55,9 @@ RNA-seq data: Processed sequence alignment files and differential expression res
 | Assembly evaluation        | DNA                                   | Mummerplot | < 5 min (1 core)                 | 22/4        |
 | Annotation                 | DNA                                   | Prokka     | < 10 min (2 cores)               | 25/4        |
 | Aligner                    | DNA indexing, DNA paired-end reads, RNA paired-end reads | BWA | < 1 min (2 cores), < 10 min (2 cores), < 15 min/sample (2 cores) | 14/5        |
-| Differential Expression    | RNA                                   | Htseq      | A few minutes, 30 min/sample (2 cores) | 20/5        |
+| Differential Expression    | RNA                                   | HtSeq, DESeq2      | A few minutes, 30 min/sample (2 cores) | 20/5        |
 | Genome comparison         | DNA                                   | Blast      | < 1 min (2 cores)                | 23/5        |
-| Visualization              | DNA, RNA                              | Act        | N/A                              | 23/5        |
+| Visualization              | DNA                              | Act        | N/A                              | 23/5        |
 
 
 ## Data Management
