@@ -9,7 +9,7 @@ The purpose of the study in this article is to investigate the molecular changes
 
 ### Objective
 
-The aim of this project is to Reproduce the genome of *Streptomyces rimosus* and Re-analyze the data from the study on *Streptomyces rimosus* genome and transcriptome analysis, focusing on comparing the mutant strain HP126 to the wild-type strain R7 in terms of gene expression and the effects on oxytetracylcline production. To investigate how Genomic rearrangements in the mutant strain S.rimosus HP126 affect its gene expressions and What are the differences in gene expression between the mutant strain HP16 and the wild-type strain, and how do these differences relate to the production of oxytetracycline.
+The aim of this project is to Reproduce the genome of *Streptomyces rimosus* and Re-analyze the data from the study on *Streptomyces rimosus* genome and transcriptome analysis, focusing on comparing the mutant strain HP126 to the wild-type strain R7 in terms of gene expression and the effects on oxytetracylcline production. To investigate how Genomic rearrangements in the mutant strain *S.rimosus* HP126 affect its gene expressions and What are the differences in gene expression between the mutant strain HP16 and the wild-type strain, and how do these differences relate to the production of oxytetracycline.
 
 ## Types of data and space needed for storage
 
