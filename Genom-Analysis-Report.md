@@ -36,19 +36,21 @@ FeatureCounts was used to count the mapped reads, and DESeq2 was employed to per
 ### 2.6.	Visualization
 Tool: ARC
 
-Artemis Comparision tool (ARC) was used tto compare two genomes visually and find ablout structural differences.
+Artemis Comparision tool (ARC) was used to compare two genomes visually and find ablout structural differences.
 
 ## 3. Results
 ### 3.1.	Quality Control
 After performing FastQC, the raw reads passed the quality threshold, with no significant issues in GC content and data loss . The length rtention is 100-300 bp before and after trimming which is good.
 Since the trimming result  is good, the data is ready for further analysis. Figure 1 and Figure 2 shows one result of FastQC before and after trimming.
 
+Table 1. Statistic summary of raw reads
+
 | Sample | Raw Paired Reads | Trimmed Paired Reads | Difference       |
 |--------|------------------|----------------------|------------------|
 | HP126  | 1,183,170        | 1,141,306            | ~3.5% trimmed    |
 | R7     | 1,433,028        | 1,374,052            | ~4.1% trimmed    |
 
-
+Table 2: GC content
 | File               | %GC               |
 |--------------------|-------------------|
 | HP126 paired reads | 71–72%            |
@@ -71,7 +73,7 @@ The Flye assembly produced the initial genome of both strains, summary of each s
 
 Pilon polishing resulted in imporved accuracy for both HP126 strain and R7 strain. R7 outperforms HP126 in assembly quality but HP126 has also high quality due to not having missmatches or gaps and good genome coverage. N50 and alignment stats are still good indicating an accurate assembly.
 
-Figure3. HP126 strain, Assembly summary
+Table 3. HP126 strain, Assembly summary
 
 | Seq Name  | Length   | Coverage | Circular | Repeat | Mult | Alt Group | Graph Path |
 |-----------|----------|----------|----------|--------|------|-----------|-------------|
@@ -80,14 +82,14 @@ Figure3. HP126 strain, Assembly summary
 | contig_4  | 550,785   | 340      | N        | Y      | 2    | *         | *,4         |
 | contig_3  | 170,368   | 244      | N        | N      | 1    | *         | 3,*         |
 
-Figure4. R7 strain, Assembly summary
+Table 4. R7 strain, Assembly summary
 
 | Seq Name  | Length   | Coverage | Circular | Repeat | Mult | Alt Group | Graph Path         |
 |-----------|----------|----------|----------|--------|------|-----------|---------------------|
 | contig_3  | 9,355,310 | 227      | N        | N      | 1    | *         | *,2,3,-2,*          |
 | contig_1  | 292,402   | 377      | N        | N      | 2    | *         | *,1,*              |
 
-Figure5. HP126 vs R7, Assembly summary
+Table 5. HP126 vs R7, Assembly summary
 
 | Metric       | HP126                                     | R7                                      |
 |--------------|--------------------------------------------|------------------------------------------|
@@ -101,31 +103,10 @@ Figure5. HP126 vs R7, Assembly summary
 | Notes        | Smaller genome, more fragmented assembly   | Fewer contigs, larger primary scaffold   |
 
 
-Figure 6. Quast Assembly summary: HP126
-| Metric                             | Value       | Notes                                                                 |
-|------------------------------------|-------------|-----------------------------------------------------------------------|
-| Number of contigs (≥ 0 bp)         | 4           | Only 4 contigs; indicates a near-complete assembly                    |
-| Total assembly length              | 8,771,835 bp| Slightly smaller than the reference (9.6 Mb)                          |
-| Largest contig                     | 6,995,866 bp| Represents the main chromosome or scaffold                           |
-| N50 / NG50                         | 6,995,866 bp| Very high; most of the genome is in one large contig                 |
-| L50 / LG50                         | 1           | Just 1 contig makes up 50% of the assembly                           |
-| Genome fraction (%)                | 90.95%      | Excellent; covers ~91% of the reference genome                       |
-| GC content (%)                     | 72.00%      | Consistent with reference (71.93%)                                   |
-| Duplication ratio                  | 1.003       | Very low redundancy; minimal duplication                             |
-| # Misassemblies                    | 0           | Indicates high structural accuracy                                   |
-| # Local misassemblies              | 0           | No minor misjoins detected                                           |
-| # Unaligned contigs                | 0           | All contigs aligned to reference                                     |
-| Mismatches per 100 kbp             | 1.98        | Very low; high base-level accuracy                                   |
-| Indels per 100 kbp                 | 4.06        | Also low; polishing worked well                                      |
-| N's per 100 kbp                    | 0.00        | No gaps (scaffolded regions); full resolution                        |
+Table 6: Quast Assembly Summary
 
 | Metric                           | HP126                          | R7                             | Notes                                                                 |
-|----------------------------------|--------------------------------|--------------------------------|-
-
-Figure 7. Quast Assembly summary: HP126 vs R7
-
-
-----------------------------------------------------------------------|
+|----------------------------------|--------------------------------|--------------------------------|-----------------------------------------------------------------------|
 | Assembly Name                    | pilon_polished_HP126           | pilon_polished_R7              | Both are polished assemblies using Pilon                              |
 | # Contigs (≥ 0 bp)               | 4                              | 2                              | Fewer contigs in R7, more contiguous                                  |
 | Total Length                     | 8,771,835 bp                   | 9,653,796 bp                   | R7's assembly is closer to the reference                              |
@@ -143,12 +124,12 @@ Figure 7. Quast Assembly summary: HP126 vs R7
 | Duplication Ratio               | 1.003                          | 1.000                          | No duplication in R7                                                 |
 
 
- 
+
 ### 3.3.	Genome Annotation
 Both HP126 and R7 genomes were annotated using Prokka. R7 has fewer contigs and longer length which give a more complete and contiguous genome. HP126 may need further polishing.
 
 
-Figure 8. Prokka Annotation Summary: HP126 vs R7
+Table 7. Prokka Annotation Summary: HP126 vs R7
 
 | Feature     | HP126               | R7                  | Notes                                                              |
 |-------------|---------------------|----------------------|---------------------------------------------------------------------|
@@ -163,18 +144,36 @@ Figure 8. Prokka Annotation Summary: HP126 vs R7
 
 
 ### 3.4.	Blast Comparison
-The comparision between HP126 and R7 genomes using MUMmer revealed significant rearrangements in the mutant genome, especially around the oxytetracycline biosynthesis cluster, suggesting that mutagenesis led to structural instability that could have contributed to
+
+![act3](https://github.com/user-attachments/assets/11564f33-6b71-4fc8-963b-ab0f0a1a47a0)
+
+
+
 ### 3.5.	RNA-Seq Data Analysis
-Differential gene expression analysis showed upregulation of the oxytetracycline biosynthesis pathway genes in HP126 compared to R7, supporting the hypothesis that mutagenesis led to increased production of oxytetracycline.
+
+
+Figure 3. Volcano plot: HP126 and R7
+
+![volcano_plot](https://github.com/user-attachments/assets/954e746e-02d8-4e7d-a49a-1ec2fa85f654)
+
+Figure 4: Volcano Plot: HP126 and R7
+
+![R7 vs HP126](https://github.com/user-attachments/assets/d5f9eae0-cfc9-4d2d-8a2b-70006ffe02cd)
+
+Figure 5. PCA Analysis: HP126 and R7
+
+![PCA  HP126 vs R7](https://github.com/user-attachments/assets/cdf65686-e814-4f31-ab22-94798be765d3)
+
+Figure 6. Heatmap of hte top 30 genes: HP126 and R7
+
+![image](https://github.com/user-attachments/assets/43c3fd00-c248-4422-90cc-edef86fdad4f)
+
+
 ### 3.6.	 Visualization
 ## 4.	Discussion
-Genomic Rearrangements: Mutagenesis in HP126 led to genetic rearrangements, including structural variations in the oxytetracycline biosynthesis cluster and other metabolic pathways related to CoA-precursors.
 
-Upregulation of key Genes: Increased oxytetracycline production in HP126 was linked to the upregulation of biosynthesis-related genes, which could be a direct result of these genomic alterations.
-
-Future Directions: Further studies may focus on fine-tuning specific pathways through genetic engineering to optimize the production of oxytetracycline or other polyketides.
 ## 5.	Conclusion
-This study demonstrates how genomic engineering in Streptomyces rimosus can enhace antibiotic production. By comparing the wild-type R7 and the mutant HP126 strains, we identified critical genomic alterations that directly contribute to increase oxytetracycline production. This study highlights the power of genomics in optimizing bacterial strains for industrial application.
+
 
 
 
