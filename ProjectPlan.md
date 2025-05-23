@@ -38,10 +38,10 @@ RNA-seq data: Processed sequence alignment files and differential expression res
 * Trimmomatic
 * Flye for long reads DNA assembly
 * Pilon for short reads DNA assembly
-* MUMmerplot
+* MUMmerplot, Quast
 * Prokka
 * BWA
-* HtSeq
+* FeatureCounts
 * DESeq2
 * BLAST
 * ACT
